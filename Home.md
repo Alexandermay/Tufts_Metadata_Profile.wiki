@@ -18,8 +18,8 @@
 | Date Created | date_created | ::RDF::Vocab::DC.created | string | multiple |
 | Date Issued | date_issued | ::RDF::Vocab::EBUCore.dateIssued | string | multiple |
 | Depositor | depositor | ::RDF::Vocab::relators.dpt | string | **singular** |
-| Description | description | ::RDF::Vocab::DC11.description | string | multiple |A description of the resource. |
-| Displays In | displays_in | ::Tufts::Vocab::Terms.displays_in | [controlled](displays.yml) | multiple |
+| Description | description | ::RDF::Vocab::DC11.description | string | multiple |A description of the resource. Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource. Use AACR2, DCRM(b), CCO, AAT, DACS or other content standards as appropriate to assist in creating the free text.|
+| Displays In | displays_in | ::Tufts::Vocab::Terms.displays_in | [controlled](displays.yml) | multiple |A controlled vocabulary of where the object can be displayed.  Other hydra heads look for this element as part of their access functionality.  OAI-PMH is generated if object's `displays` is set to "DL"|
 | Embargo Note | embargo_note | ::RDF::Vocab:: premis.TermOfRestriction | string | **singluar** |
 | End Date | end_date | ::RDF::Vocab::PREMIS.hasEndDate | string | **singluar** |
 | Extent | extent | ::RDF::Vocab::DC.extent | string | **singluar** |
